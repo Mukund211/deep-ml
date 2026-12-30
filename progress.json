@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:57:23.977Z",
+  "generated_at": "2026-12-30T02:57:26.042Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -10,7 +10,7 @@
       "url": "https://www.deep-ml.com/math-problems/7",
       "path": "math/0007-vector-operations",
       "first_solved_at": "2026-12-29T17:10:41.459Z",
-      "last_pushed_at": "2026-12-29T17:10:41.459Z"
+      "last_pushed_at": "2026-12-30T02:57:26.039Z"
     },
     "math:9": {
       "kind": "math",
@@ -21,7 +21,7 @@
       "url": "https://www.deep-ml.com/math-problems/9",
       "path": "math/0009-matrix-basics",
       "first_solved_at": "2026-12-29T17:13:40.078Z",
-      "last_pushed_at": "2026-12-29T17:13:40.078Z"
+      "last_pushed_at": "2026-12-30T02:57:26.039Z"
     },
     "math:10": {
       "kind": "math",
@@ -32,7 +32,7 @@
       "url": "https://www.deep-ml.com/math-problems/10",
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2026-12-29T17:15:31.274Z",
-      "last_pushed_at": "2026-12-29T17:15:31.274Z"
+      "last_pushed_at": "2026-12-30T02:57:26.039Z"
     },
     "math:8": {
       "kind": "math",
@@ -43,7 +43,7 @@
       "url": "https://www.deep-ml.com/math-problems/8",
       "path": "math/0008-vector-norms-and-linear-independence",
       "first_solved_at": "2026-12-29T18:08:29.975Z",
-      "last_pushed_at": "2026-12-29T18:08:29.975Z"
+      "last_pushed_at": "2026-12-30T02:57:26.039Z"
     },
     "problem:121": {
       "kind": "problem",
